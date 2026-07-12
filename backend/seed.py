@@ -1,4 +1,4 @@
-"""Seed script: populate the database with a conic-section assignment (圆锥曲线大题, 8 students).
+"""Seed script: populate the database with a conic-section assignment (圆锥曲线大题, 9 students).
 
 Usage:
     python seed.py           # seed if DB is empty
